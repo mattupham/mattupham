@@ -1,6 +1,6 @@
 # Hey <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28px" alt="wave" /> I'm Matt Upham
 
-Software engineer focused on frontend and full-stack development.
+Software engineer focused on full-stack development.
 
 Building with modern web technologies, AI tooling, and product-focused engineering.
 
